@@ -1,0 +1,46 @@
+name: Sync Competitor Instagram Benchmarks
+
+on:
+  schedule:
+    # Runs once daily at 04:30 UTC (10:00 AM IST), offset from publishing & own-stats sync
+    - cron: '30 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-competitors:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout scripts and stats (fast sparse)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            sync_competitors.py
+            stats
+          sparse-checkout-cone-mode: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch Competitor Benchmarks via business_discovery
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 sync_competitors.py
+
+      - name: Commit updated competitor CSVs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats/competitors_summary.csv stats/competitors_posts.csv stats/competitors_raw.json
+          if git diff --cached --quiet; then
+            echo "No competitor stats changes to commit."
+          else
+            git commit -m "chore: update competitor Instagram benchmarks"
+            git pull --rebase origin main
+            git push
+          fi
