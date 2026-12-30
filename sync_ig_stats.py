@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 """
 Fast parallel collector for all available Instagram profile, Reels/feed media
@@ -514,4 +513,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-```
+
