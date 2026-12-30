@@ -1,7 +1,292 @@
 {
-  "snapshot_at_utc": "2026-12-30T03:57:10.690095+00:00",
-  "period_days": 7,
-  "daily_total_value": {},
+  "snapshot_at_utc": "2026-12-30T04:56:54.425035+00:00",
+  "last_7_days_total_value": {
+    "views": 76789,
+    "reach": 35435,
+    "profile_views": 156,
+    "website_clicks": 0,
+    "accounts_engaged": 1845,
+    "total_interactions": 3312,
+    "likes": 2523,
+    "comments": 23,
+    "shares": 204,
+    "saves": 423,
+    "replies": 0,
+    "follows_and_unfollows": "",
+    "profile_links_taps": 0,
+    "active_follower_count": 271
+  },
+  "last_28_days_total_value": {
+    "views": 456762,
+    "reach": 190026,
+    "profile_views": 565,
+    "website_clicks": 0,
+    "accounts_engaged": 8066,
+    "total_interactions": 16972,
+    "likes": 13047,
+    "comments": 62,
+    "shares": 1383,
+    "saves": 1779,
+    "replies": 0,
+    "follows_and_unfollows": "",
+    "profile_links_taps": 0,
+    "active_follower_count": 271
+  },
+  "last_28_days_time_series": {
+    "follower_count": [
+      {
+        "value": 0,
+        "end_time": "2026-12-02T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-03T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-04T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-05T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-06T08:00:00+0000"
+      },
+      {
+        "value": 2,
+        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+        "value": 2,
+        "end_time": "2026-12-08T08:00:00+0000"
+      },
+      {
+        "value": 7,
+        "end_time": "2026-12-09T08:00:00+0000"
+      },
+      {
+        "value": 10,
+        "end_time": "2026-12-10T08:00:00+0000"
+      },
+      {
+        "value": 9,
+        "end_time": "2026-12-11T08:00:00+0000"
+      },
+      {
+        "value": 23,
+        "end_time": "2026-12-12T08:00:00+0000"
+      },
+      {
+        "value": 14,
+        "end_time": "2026-12-13T08:00:00+0000"
+      },
+      {
+        "value": 15,
+        "end_time": "2026-12-14T08:00:00+0000"
+      },
+      {
+        "value": 18,
+        "end_time": "2026-12-15T08:00:00+0000"
+      },
+      {
+        "value": 8,
+        "end_time": "2026-12-16T08:00:00+0000"
+      },
+      {
+        "value": 16,
+        "end_time": "2026-12-17T08:00:00+0000"
+      },
+      {
+        "value": 21,
+        "end_time": "2026-12-18T08:00:00+0000"
+      },
+      {
+        "value": 13,
+        "end_time": "2026-12-19T08:00:00+0000"
+      },
+      {
+        "value": 8,
+        "end_time": "2026-12-20T08:00:00+0000"
+      },
+      {
+        "value": 10,
+        "end_time": "2026-12-21T08:00:00+0000"
+      },
+      {
+        "value": 17,
+        "end_time": "2026-12-22T08:00:00+0000"
+      },
+      {
+        "value": 4,
+        "end_time": "2026-12-23T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-24T08:00:00+0000"
+      },
+      {
+        "value": 53,
+        "end_time": "2026-12-25T08:00:00+0000"
+      },
+      {
+        "value": 11,
+        "end_time": "2026-12-26T08:00:00+0000"
+      },
+      {
+        "value": 9,
+        "end_time": "2026-12-27T08:00:00+0000"
+      },
+      {
+        "value": 13,
+        "end_time": "2026-12-28T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-29T08:00:00+0000"
+      }
+    ],
+    "reach": [
+      {
+        "value": 0,
+        "end_time": "2026-12-02T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-03T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-04T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-05T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-06T08:00:00+0000"
+      },
+      {
+        "value": 4704,
+        "end_time": "2026-12-07T08:00:00+0000"
+      },
+      {
+        "value": 3394,
+        "end_time": "2026-12-08T08:00:00+0000"
+      },
+      {
+        "value": 7018,
+        "end_time": "2026-12-09T08:00:00+0000"
+      },
+      {
+        "value": 17278,
+        "end_time": "2026-12-10T08:00:00+0000"
+      },
+      {
+        "value": 26930,
+        "end_time": "2026-12-11T08:00:00+0000"
+      },
+      {
+        "value": 14755,
+        "end_time": "2026-12-12T08:00:00+0000"
+      },
+      {
+        "value": 18349,
+        "end_time": "2026-12-13T08:00:00+0000"
+      },
+      {
+        "value": 21353,
+        "end_time": "2026-12-14T08:00:00+0000"
+      },
+      {
+        "value": 24586,
+        "end_time": "2026-12-15T08:00:00+0000"
+      },
+      {
+        "value": 13474,
+        "end_time": "2026-12-16T08:00:00+0000"
+      },
+      {
+        "value": 21611,
+        "end_time": "2026-12-17T08:00:00+0000"
+      },
+      {
+        "value": 21345,
+        "end_time": "2026-12-18T08:00:00+0000"
+      },
+      {
+        "value": 17051,
+        "end_time": "2026-12-19T08:00:00+0000"
+      },
+      {
+        "value": 2573,
+        "end_time": "2026-12-20T08:00:00+0000"
+      },
+      {
+        "value": 9409,
+        "end_time": "2026-12-21T08:00:00+0000"
+      },
+      {
+        "value": 6049,
+        "end_time": "2026-12-22T08:00:00+0000"
+      },
+      {
+        "value": 1933,
+        "end_time": "2026-12-23T08:00:00+0000"
+      },
+      {
+        "value": 280,
+        "end_time": "2026-12-24T08:00:00+0000"
+      },
+      {
+        "value": 7917,
+        "end_time": "2026-12-25T08:00:00+0000"
+      },
+      {
+        "value": 1980,
+        "end_time": "2026-12-26T08:00:00+0000"
+      },
+      {
+        "value": 7498,
+        "end_time": "2026-12-27T08:00:00+0000"
+      },
+      {
+        "value": 12800,
+        "end_time": "2026-12-28T08:00:00+0000"
+      },
+      {
+        "value": 11632,
+        "end_time": "2026-12-29T08:00:00+0000"
+      }
+    ]
+  },
+  "follow_type_breakdown_28d": {
+    "views": 456762,
+    "reach": 190026,
+    "follows_and_unfollows": [
+      {
+        "dimension_keys": [
+          "follow_type"
+        ],
+        "results": [
+          {
+            "dimension_values": [
+              "FOLLOWER"
+            ],
+            "value": 283
+          },
+          {
+            "dimension_values": [
+              "NON_FOLLOWER"
+            ],
+            "value": 12
+          }
+        ]
+      }
+    ]
+  },
   "online_followers": [
     {
       "value": {
