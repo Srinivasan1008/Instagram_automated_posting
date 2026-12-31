@@ -1,5 +1,5 @@
 {
-  "snapshot_at_utc": "2026-12-31T07:40:02.233659+00:00",
+  "snapshot_at_utc": "2026-12-31T19:35:10.930845+00:00",
   "follower_demographics": {
     "age": {
       "breakdowns": [
@@ -502,43 +502,43 @@
               "dimension_values": [
                 "13-17"
               ],
-              "value": 445
+              "value": 501
             },
             {
               "dimension_values": [
                 "18-24"
               ],
-              "value": 2600
+              "value": 2873
             },
             {
               "dimension_values": [
                 "25-34"
               ],
-              "value": 2923
+              "value": 3348
             },
             {
               "dimension_values": [
                 "35-44"
               ],
-              "value": 683
+              "value": 803
             },
             {
               "dimension_values": [
                 "45-54"
               ],
-              "value": 291
+              "value": 339
             },
             {
               "dimension_values": [
                 "55-64"
               ],
-              "value": 102
+              "value": 112
             },
             {
               "dimension_values": [
                 "65+"
               ],
-              "value": 35
+              "value": 39
             }
           ]
         }
@@ -555,31 +555,31 @@
               "dimension_values": [
                 "Karur, Tamil Nadu"
               ],
-              "value": 20
+              "value": 23
             },
             {
               "dimension_values": [
                 "Vellore, Tamil Nadu"
               ],
-              "value": 34
+              "value": 40
             },
             {
               "dimension_values": [
                 "Cuddalore, Tamil Nadu"
               ],
-              "value": 22
+              "value": 26
             },
             {
               "dimension_values": [
                 "Coimbatore, Tamil Nadu"
               ],
-              "value": 250
+              "value": 295
             },
             {
               "dimension_values": [
                 "Kochi, Kerala"
               ],
-              "value": 17
+              "value": 22
             },
             {
               "dimension_values": [
@@ -591,25 +591,19 @@
               "dimension_values": [
                 "Mysuru, Karnataka"
               ],
-              "value": 40
+              "value": 46
             },
             {
               "dimension_values": [
                 "Palladam, Tamil Nadu"
               ],
-              "value": 28
+              "value": 31
             },
             {
               "dimension_values": [
                 "Pune, Maharashtra"
               ],
-              "value": 27
-            },
-            {
-              "dimension_values": [
-                "Singaperumalkoil, Tamil Nadu"
-              ],
-              "value": 20
+              "value": 31
             },
             {
               "dimension_values": [
@@ -619,9 +613,15 @@
             },
             {
               "dimension_values": [
+                "Singaperumalkoil, Tamil Nadu"
+              ],
+              "value": 28
+            },
+            {
+              "dimension_values": [
                 "Madurai, Tamil Nadu"
               ],
-              "value": 116
+              "value": 120
             },
             {
               "dimension_values": [
@@ -633,37 +633,37 @@
               "dimension_values": [
                 "Kanchipuram, Tamil Nadu"
               ],
-              "value": 21
+              "value": 23
             },
             {
               "dimension_values": [
                 "Tuticorin, Tamil Nadu"
               ],
-              "value": 28
+              "value": 30
             },
             {
               "dimension_values": [
                 "Namakkal, Tamil Nadu"
               ],
-              "value": 28
+              "value": 32
             },
             {
               "dimension_values": [
                 "Abu Dhabi, Abu Dhabi"
               ],
-              "value": 17
+              "value": 23
             },
             {
               "dimension_values": [
                 "Colombo, Western Province"
               ],
-              "value": 25
+              "value": 35
             },
             {
               "dimension_values": [
                 "Delhi, Delhi"
               ],
-              "value": 19
+              "value": 24
             },
             {
               "dimension_values": [
@@ -675,13 +675,13 @@
               "dimension_values": [
                 "Dharmapuri, Tamil Nadu"
               ],
-              "value": 20
+              "value": 21
             },
             {
               "dimension_values": [
                 "Chanda Nagar, Telangana"
               ],
-              "value": 75
+              "value": 82
             },
             {
               "dimension_values": [
@@ -693,109 +693,109 @@
               "dimension_values": [
                 "Perundurai, Tamil Nadu"
               ],
-              "value": 17
+              "value": 21
             },
             {
               "dimension_values": [
                 "Chennai, Tamil Nadu"
               ],
-              "value": 1898
+              "value": 2184
             },
             {
               "dimension_values": [
                 "Krishnagiri, Tamil Nadu"
               ],
-              "value": 20
+              "value": 24
             },
             {
               "dimension_values": [
                 "Dindigul, Tamil Nadu"
               ],
-              "value": 23
+              "value": 28
             },
             {
               "dimension_values": [
                 "Salem, Tamil Nadu"
               ],
-              "value": 64
+              "value": 66
             },
             {
               "dimension_values": [
-                "Thiruvananthapuram, Kerala"
-              ],
-              "value": 26
-            },
-            {
-              "dimension_values": [
-                "Tiruchengodu, Tamil Nadu"
-              ],
-              "value": 43
-            },
-            {
-              "dimension_values": [
-                "Dubai, Dubai"
-              ],
-              "value": 48
-            },
-            {
-              "dimension_values": [
-                "Pondicherry, Puducherry"
-              ],
-              "value": 44
-            },
-            {
-              "dimension_values": [
-                "Mumbai, Maharashtra"
-              ],
-              "value": 88
-            },
-            {
-              "dimension_values": [
-                "Tiruchirappalli, Tamil Nadu"
-              ],
-              "value": 117
-            },
-            {
-              "dimension_values": [
-                "Bengaluru, Karnataka"
-              ],
-              "value": 955
-            },
-            {
-              "dimension_values": [
-                "Tirupur, Tamil Nadu"
-              ],
-              "value": 29
-            },
-            {
-              "dimension_values": [
-                "Viswanatheperi, Tamil Nadu"
-              ],
-              "value": 31
-            },
-            {
-              "dimension_values": [
-                "Tirupati, Andhra Pradesh"
+                "Kumbakonam, Tamil Nadu"
               ],
               "value": 21
             },
             {
               "dimension_values": [
+                "Thiruvananthapuram, Kerala"
+              ],
+              "value": 28
+            },
+            {
+              "dimension_values": [
+                "Tiruchengodu, Tamil Nadu"
+              ],
+              "value": 51
+            },
+            {
+              "dimension_values": [
+                "Dubai, Dubai"
+              ],
+              "value": 60
+            },
+            {
+              "dimension_values": [
+                "Pondicherry, Puducherry"
+              ],
+              "value": 47
+            },
+            {
+              "dimension_values": [
+                "Mumbai, Maharashtra"
+              ],
+              "value": 97
+            },
+            {
+              "dimension_values": [
+                "Tiruchirappalli, Tamil Nadu"
+              ],
+              "value": 130
+            },
+            {
+              "dimension_values": [
+                "Bengaluru, Karnataka"
+              ],
+              "value": 1061
+            },
+            {
+              "dimension_values": [
+                "Viswanatheperi, Tamil Nadu"
+              ],
+              "value": 30
+            },
+            {
+              "dimension_values": [
+                "Tirupur, Tamil Nadu"
+              ],
+              "value": 38
+            },
+            {
+              "dimension_values": [
+                "Tirupati, Andhra Pradesh"
+              ],
+              "value": 23
+            },
+            {
+              "dimension_values": [
                 "Visakhapatnam, Andhra Pradesh"
               ],
-              "value": 31
+              "value": 36
             },
             {
               "dimension_values": [
                 "Singapore, Singapore"
               ],
-              "value": 63
-            },
-            {
-              "dimension_values": [
-                "Robertsonpet, Karnataka"
-              ],
-              "value": 18
+              "value": 73
             },
             {
               "dimension_values": [
@@ -807,19 +807,19 @@
               "dimension_values": [
                 "Erode, Tamil Nadu"
               ],
-              "value": 30
+              "value": 35
             },
             {
               "dimension_values": [
                 "Hosur, Tamil Nadu"
               ],
-              "value": 34
+              "value": 37
             },
             {
               "dimension_values": [
                 "Madukkarai, Tamil Nadu"
               ],
-              "value": 69
+              "value": 80
             }
           ]
         }
@@ -836,13 +836,13 @@
               "dimension_values": [
                 "NO"
               ],
-              "value": 1
+              "value": 2
             },
             {
               "dimension_values": [
                 "DE"
               ],
-              "value": 20
+              "value": 22
             },
             {
               "dimension_values": [
@@ -852,15 +852,21 @@
             },
             {
               "dimension_values": [
-                "BE"
+                "TW"
               ],
               "value": 2
             },
             {
               "dimension_values": [
-                "TW"
+                "BE"
               ],
-              "value": 2
+              "value": 3
+            },
+            {
+              "dimension_values": [
+                "FI"
+              ],
+              "value": 3
             },
             {
               "dimension_values": [
@@ -884,7 +890,7 @@
               "dimension_values": [
                 "JP"
               ],
-              "value": 3
+              "value": 4
             },
             {
               "dimension_values": [
@@ -896,31 +902,25 @@
               "dimension_values": [
                 "FR"
               ],
-              "value": 14
-            },
-            {
-              "dimension_values": [
-                "HU"
-              ],
-              "value": 1
+              "value": 17
             },
             {
               "dimension_values": [
                 "SA"
               ],
-              "value": 18
+              "value": 21
             },
             {
               "dimension_values": [
                 "QA"
               ],
-              "value": 7
+              "value": 8
             },
             {
               "dimension_values": [
                 "SG"
               ],
-              "value": 63
+              "value": 73
             },
             {
               "dimension_values": [
@@ -932,7 +932,7 @@
               "dimension_values": [
                 "GB"
               ],
-              "value": 75
+              "value": 89
             },
             {
               "dimension_values": [
@@ -944,7 +944,7 @@
               "dimension_values": [
                 "IE"
               ],
-              "value": 10
+              "value": 11
             },
             {
               "dimension_values": [
@@ -956,19 +956,19 @@
               "dimension_values": [
                 "OM"
               ],
-              "value": 9
+              "value": 10
             },
             {
               "dimension_values": [
                 "CA"
               ],
-              "value": 25
+              "value": 29
             },
             {
               "dimension_values": [
                 "US"
               ],
-              "value": 78
+              "value": 97
             },
             {
               "dimension_values": [
@@ -980,13 +980,13 @@
               "dimension_values": [
                 "GH"
               ],
-              "value": 3
+              "value": 4
             },
             {
               "dimension_values": [
                 "AE"
               ],
-              "value": 89
+              "value": 107
             },
             {
               "dimension_values": [
@@ -998,13 +998,13 @@
               "dimension_values": [
                 "IN"
               ],
-              "value": 6259
+              "value": 7052
             },
             {
               "dimension_values": [
                 "ZA"
               ],
-              "value": 14
+              "value": 15
             },
             {
               "dimension_values": [
@@ -1040,17 +1040,23 @@
               "dimension_values": [
                 "KW"
               ],
-              "value": 12
+              "value": 13
             },
             {
               "dimension_values": [
                 "MY"
               ],
-              "value": 219
+              "value": 253
             },
             {
               "dimension_values": [
                 "MZ"
+              ],
+              "value": 2
+            },
+            {
+              "dimension_values": [
+                "AO"
               ],
               "value": 2
             },
@@ -1070,13 +1076,7 @@
               "dimension_values": [
                 "AU"
               ],
-              "value": 18
-            },
-            {
-              "dimension_values": [
-                "VN"
-              ],
-              "value": 2
+              "value": 22
             },
             {
               "dimension_values": [
@@ -1100,7 +1100,7 @@
               "dimension_values": [
                 "LK"
               ],
-              "value": 49
+              "value": 63
             }
           ]
         }
@@ -1117,19 +1117,19 @@
               "dimension_values": [
                 "F"
               ],
-              "value": 964
+              "value": 1043
             },
             {
               "dimension_values": [
                 "M"
               ],
-              "value": 4990
+              "value": 5703
             },
             {
               "dimension_values": [
                 "U"
               ],
-              "value": 1125
+              "value": 1269
             }
           ]
         }
