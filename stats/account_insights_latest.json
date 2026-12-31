@@ -1,43 +1,39 @@
 {
-  "snapshot_at_utc": "2026-12-30T07:35:53.175491+00:00",
+  "snapshot_at_utc": "2026-12-31T05:01:43.123017+00:00",
   "last_7_days_total_value": {
-    "views": 77733,
-    "reach": 35638,
+    "views": 78344,
+    "reach": 35158,
     "profile_views": 156,
     "website_clicks": 0,
-    "accounts_engaged": 1855,
-    "total_interactions": 3346,
-    "likes": 2546,
+    "accounts_engaged": 1784,
+    "total_interactions": 3290,
+    "likes": 2502,
     "comments": 23,
-    "shares": 207,
-    "saves": 428,
+    "shares": 201,
+    "saves": 425,
     "replies": 0,
     "follows_and_unfollows": "",
     "profile_links_taps": 0,
-    "active_follower_count": 271
+    "active_follower_count": 292
   },
   "last_28_days_total_value": {
-    "views": 457706,
-    "reach": 190377,
-    "profile_views": 565,
+    "views": 461252,
+    "reach": 190964,
+    "profile_views": 575,
     "website_clicks": 0,
-    "accounts_engaged": 8066,
-    "total_interactions": 17006,
-    "likes": 13070,
+    "accounts_engaged": 8101,
+    "total_interactions": 17137,
+    "likes": 13169,
     "comments": 62,
-    "shares": 1386,
-    "saves": 1784,
+    "shares": 1392,
+    "saves": 1806,
     "replies": 0,
     "follows_and_unfollows": "",
     "profile_links_taps": 0,
-    "active_follower_count": 271
+    "active_follower_count": 292
   },
   "last_28_days_time_series": {
     "follower_count": [
-      {
-        "value": 0,
-        "end_time": "2026-12-02T08:00:00+0000"
-      },
       {
         "value": 0,
         "end_time": "2026-12-03T08:00:00+0000"
@@ -143,15 +139,15 @@
         "end_time": "2026-12-28T08:00:00+0000"
       },
       {
-        "value": 0,
+        "value": 22,
         "end_time": "2026-12-29T08:00:00+0000"
+      },
+      {
+        "value": 0,
+        "end_time": "2026-12-30T08:00:00+0000"
       }
     ],
     "reach": [
-      {
-        "value": 0,
-        "end_time": "2026-12-02T08:00:00+0000"
-      },
       {
         "value": 0,
         "end_time": "2026-12-03T08:00:00+0000"
@@ -257,14 +253,18 @@
         "end_time": "2026-12-28T08:00:00+0000"
       },
       {
-        "value": 11996,
+        "value": 12056,
         "end_time": "2026-12-29T08:00:00+0000"
+      },
+      {
+        "value": 1941,
+        "end_time": "2026-12-30T08:00:00+0000"
       }
     ]
   },
   "follow_type_breakdown_28d": {
-    "views": 457706,
-    "reach": 190377,
+    "views": 461252,
+    "reach": 190964,
     "follows_and_unfollows": [
       {
         "dimension_keys": [
@@ -275,13 +275,13 @@
             "dimension_values": [
               "FOLLOWER"
             ],
-            "value": 283
+            "value": 305
           },
           {
             "dimension_values": [
               "NON_FOLLOWER"
             ],
-            "value": 12
+            "value": 13
           }
         ]
       }
@@ -290,36 +290,36 @@
   "online_followers": [
     {
       "value": {
-        "0": 145,
-        "1": 148,
-        "2": 149,
-        "3": 129,
-        "4": 143,
-        "5": 143,
-        "6": 143,
-        "7": 155,
-        "8": 156,
+        "0": 139,
+        "1": 151,
+        "2": 152,
+        "3": 151,
+        "4": 157,
+        "5": 166,
+        "6": 174,
+        "7": 162,
+        "8": 171,
         "9": 159,
-        "10": 120,
-        "11": 80,
-        "12": 51,
-        "13": 39,
-        "14": 31,
+        "10": 111,
+        "11": 83,
+        "12": 45,
+        "13": 40,
+        "14": 37,
         "15": 40,
-        "16": 53,
-        "17": 78,
-        "18": 107,
-        "19": 129,
-        "20": 139,
-        "21": 127,
-        "22": 132,
-        "23": 128
+        "16": 52,
+        "17": 86,
+        "18": 113,
+        "19": 126,
+        "20": 142,
+        "21": 151,
+        "22": 137,
+        "23": 141
       },
-      "end_time": "2026-12-28T08:00:00+0000"
+      "end_time": "2026-12-29T08:00:00+0000"
     },
     {
       "value": {},
-      "end_time": "2026-12-29T08:00:00+0000"
+      "end_time": "2026-12-30T08:00:00+0000"
     }
   ]
 }

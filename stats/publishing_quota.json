@@ -1,8 +1,8 @@
 {
-  "quota_usage": 20,
+  "quota_usage": 0,
   "config": {
     "quota_total": 100,
     "quota_duration": 86400
   },
-  "snapshot_at_utc": "2026-12-30T07:35:53.175491+00:00"
+  "snapshot_at_utc": "2026-12-31T05:01:43.123017+00:00"
 }
