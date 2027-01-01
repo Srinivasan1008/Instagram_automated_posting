@@ -1,32 +1,32 @@
 {
-  "snapshot_at_utc": "2027-01-01T05:04:42.580955+00:00",
+  "snapshot_at_utc": "2027-01-01T07:50:52.075273+00:00",
   "last_7_days_total_value": {
-    "views": 85507,
-    "reach": 38713,
-    "profile_views": 165,
+    "views": 86518,
+    "reach": 38880,
+    "profile_views": 166,
     "website_clicks": 0,
-    "accounts_engaged": 1956,
-    "total_interactions": 3585,
-    "likes": 2725,
+    "accounts_engaged": 1995,
+    "total_interactions": 3636,
+    "likes": 2768,
     "comments": 27,
-    "shares": 210,
-    "saves": 473,
+    "shares": 211,
+    "saves": 479,
     "replies": 0,
     "follows_and_unfollows": "",
     "profile_links_taps": 0,
     "active_follower_count": 297
   },
   "last_28_days_total_value": {
-    "views": 468843,
-    "reach": 193078,
-    "profile_views": 589,
+    "views": 469854,
+    "reach": 193222,
+    "profile_views": 590,
     "website_clicks": 0,
-    "accounts_engaged": 8284,
-    "total_interactions": 17459,
-    "likes": 13407,
+    "accounts_engaged": 8322,
+    "total_interactions": 17510,
+    "likes": 13450,
     "comments": 66,
-    "shares": 1405,
-    "saves": 1858,
+    "shares": 1406,
+    "saves": 1864,
     "replies": 0,
     "follows_and_unfollows": "",
     "profile_links_taps": 0,
@@ -257,14 +257,14 @@
         "end_time": "2026-12-30T08:00:00+0000"
       },
       {
-        "value": 4135,
+        "value": 4785,
         "end_time": "2026-12-31T08:00:00+0000"
       }
     ]
   },
   "follow_type_breakdown_28d": {
-    "views": 468843,
-    "reach": 193078,
+    "views": 469854,
+    "reach": 193222,
     "follows_and_unfollows": [
       {
         "dimension_keys": [
