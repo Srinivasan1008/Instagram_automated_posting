@@ -1,5 +1,5 @@
 {
-  "snapshot_at_utc": "2026-12-31T19:35:10.930845+00:00",
+  "snapshot_at_utc": "2027-01-01T05:04:42.580955+00:00",
   "follower_demographics": {
     "age": {
       "breakdowns": [
@@ -18,25 +18,25 @@
               "dimension_values": [
                 "18-24"
               ],
-              "value": 27
+              "value": 28
             },
             {
               "dimension_values": [
                 "25-34"
               ],
-              "value": 97
+              "value": 98
             },
             {
               "dimension_values": [
                 "35-44"
               ],
-              "value": 89
+              "value": 91
             },
             {
               "dimension_values": [
                 "45-54"
               ],
-              "value": 49
+              "value": 50
             },
             {
               "dimension_values": [
@@ -63,27 +63,15 @@
           "results": [
             {
               "dimension_values": [
+                "Selby, England"
+              ],
+              "value": 1
+            },
+            {
+              "dimension_values": [
                 "Vellore, Tamil Nadu"
               ],
               "value": 3
-            },
-            {
-              "dimension_values": [
-                "Weston-super-Mare, England"
-              ],
-              "value": 1
-            },
-            {
-              "dimension_values": [
-                "Cuddalore, Tamil Nadu"
-              ],
-              "value": 1
-            },
-            {
-              "dimension_values": [
-                "Tenkasi, Tamil Nadu"
-              ],
-              "value": 2
             },
             {
               "dimension_values": [
@@ -93,25 +81,19 @@
             },
             {
               "dimension_values": [
-                "Ipoh, Perak"
+                "Durg, Chhattisgarh"
               ],
               "value": 1
             },
             {
               "dimension_values": [
-                "Kampong Simpang Tiga, Selangor"
+                "Relmangra, Rajasthan"
               ],
               "value": 1
             },
             {
               "dimension_values": [
-                "Kochi, Kerala"
-              ],
-              "value": 1
-            },
-            {
-              "dimension_values": [
-                "Phanda, Madhya Pradesh"
+                "Nantes, Pays de la Loire"
               ],
               "value": 1
             },
@@ -123,15 +105,15 @@
             },
             {
               "dimension_values": [
-                "Minjur, Tamil Nadu"
-              ],
-              "value": 1
-            },
-            {
-              "dimension_values": [
                 "Tirupattur, Tamil Nadu"
               ],
               "value": 3
+            },
+            {
+              "dimension_values": [
+                "Lalgudi, Tamil Nadu"
+              ],
+              "value": 1
             },
             {
               "dimension_values": [
@@ -147,7 +129,7 @@
             },
             {
               "dimension_values": [
-                "Karaikudi, Tamil Nadu"
+                "Jeddah, Makkah Region"
               ],
               "value": 1
             },
@@ -156,12 +138,6 @@
                 "Tuticorin, Tamil Nadu"
               ],
               "value": 2
-            },
-            {
-              "dimension_values": [
-                "Winston-Salem, North Carolina"
-              ],
-              "value": 1
             },
             {
               "dimension_values": [
@@ -189,6 +165,18 @@
             },
             {
               "dimension_values": [
+                "Manama, Capital Governorate"
+              ],
+              "value": 1
+            },
+            {
+              "dimension_values": [
+                "Kampong Asam Kumbang, Perak"
+              ],
+              "value": 1
+            },
+            {
+              "dimension_values": [
                 "Chanda Nagar, Telangana"
               ],
               "value": 2
@@ -198,18 +186,6 @@
                 "Thanjavur, Tamil Nadu"
               ],
               "value": 3
-            },
-            {
-              "dimension_values": [
-                "Gobichettipalaiyam, Tamil Nadu"
-              ],
-              "value": 1
-            },
-            {
-              "dimension_values": [
-                "Istanbul, Istanbul Province"
-              ],
-              "value": 1
             },
             {
               "dimension_values": [
@@ -227,7 +203,7 @@
               "dimension_values": [
                 "Chennai, Tamil Nadu"
               ],
-              "value": 72
+              "value": 73
             },
             {
               "dimension_values": [
@@ -237,15 +213,21 @@
             },
             {
               "dimension_values": [
-                "Krishnagiri, Tamil Nadu"
+                "Petaling Jaya, Selangor"
               ],
               "value": 2
             },
             {
               "dimension_values": [
-                "Kumbakonam, Tamil Nadu"
+                "Davangere, Karnataka"
               ],
               "value": 1
+            },
+            {
+              "dimension_values": [
+                "Krishnagiri, Tamil Nadu"
+              ],
+              "value": 2
             },
             {
               "dimension_values": [
@@ -261,12 +243,6 @@
             },
             {
               "dimension_values": [
-                "Kumbalgod, Karnataka"
-              ],
-              "value": 1
-            },
-            {
-              "dimension_values": [
                 "Tiruchengodu, Tamil Nadu"
               ],
               "value": 2
@@ -279,15 +255,21 @@
             },
             {
               "dimension_values": [
-                "Pondicherry, Puducherry"
+                "Mumbai, Maharashtra"
+              ],
+              "value": 4
+            },
+            {
+              "dimension_values": [
+                "Réunion, Réunion"
               ],
               "value": 1
             },
             {
               "dimension_values": [
-                "Mumbai, Maharashtra"
+                "Raichur, Karnataka"
               ],
-              "value": 3
+              "value": 1
             },
             {
               "dimension_values": [
@@ -299,11 +281,29 @@
               "dimension_values": [
                 "Bengaluru, Karnataka"
               ],
-              "value": 25
+              "value": 26
+            },
+            {
+              "dimension_values": [
+                "Viswanatheperi, Tamil Nadu"
+              ],
+              "value": 1
             },
             {
               "dimension_values": [
                 "Brushy Creek, Texas"
+              ],
+              "value": 1
+            },
+            {
+              "dimension_values": [
+                "Tittagudi, Tamil Nadu"
+              ],
+              "value": 1
+            },
+            {
+              "dimension_values": [
+                "Norrköping, Östergötland County"
               ],
               "value": 1
             },
@@ -321,9 +321,9 @@
             },
             {
               "dimension_values": [
-                "Sultans Battery, Kerala"
+                "Madukkarai, Tamil Nadu"
               ],
-              "value": 1
+              "value": 2
             },
             {
               "dimension_values": [
@@ -358,7 +358,7 @@
               "dimension_values": [
                 "IN"
               ],
-              "value": 233
+              "value": 238
             },
             {
               "dimension_values": [
@@ -477,13 +477,13 @@
               "dimension_values": [
                 "M"
               ],
-              "value": 212
+              "value": 216
             },
             {
               "dimension_values": [
                 "U"
               ],
-              "value": 51
+              "value": 52
             }
           ]
         }
