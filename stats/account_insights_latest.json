@@ -1,32 +1,32 @@
 {
-  "snapshot_at_utc": "2027-01-01T19:10:29.481970+00:00",
+  "snapshot_at_utc": "2027-01-02T07:28:05.046297+00:00",
   "last_7_days_total_value": {
-    "views": 78166,
-    "reach": 35343,
-    "profile_views": 117,
+    "views": 87549,
+    "reach": 40898,
+    "profile_views": 140,
     "website_clicks": 0,
-    "accounts_engaged": 1679,
-    "total_interactions": 3075,
-    "likes": 2378,
-    "comments": 14,
-    "shares": 168,
-    "saves": 400,
+    "accounts_engaged": 2033,
+    "total_interactions": 3609,
+    "likes": 2791,
+    "comments": 16,
+    "shares": 198,
+    "saves": 470,
     "replies": 0,
     "follows_and_unfollows": "",
     "profile_links_taps": 0,
     "active_follower_count": 304
   },
   "last_28_days_total_value": {
-    "views": 474270,
-    "reach": 194656,
-    "profile_views": 595,
+    "views": 483653,
+    "reach": 199682,
+    "profile_views": 618,
     "website_clicks": 0,
-    "accounts_engaged": 8448,
-    "total_interactions": 17741,
-    "likes": 13624,
-    "comments": 66,
-    "shares": 1425,
-    "saves": 1892,
+    "accounts_engaged": 8807,
+    "total_interactions": 18275,
+    "likes": 14037,
+    "comments": 68,
+    "shares": 1455,
+    "saves": 1962,
     "replies": 0,
     "follows_and_unfollows": "",
     "profile_links_taps": 0,
@@ -257,14 +257,14 @@
         "end_time": "2026-12-31T08:00:00+0000"
       },
       {
-        "value": 2908,
+        "value": 8700,
         "end_time": "2027-01-01T08:00:00+0000"
       }
     ]
   },
   "follow_type_breakdown_28d": {
-    "views": 474270,
-    "reach": 194656,
+    "views": 483653,
+    "reach": 199682,
     "follows_and_unfollows": [
       {
         "dimension_keys": [
@@ -289,7 +289,32 @@
   },
   "online_followers": [
     {
-      "value": {},
+      "value": {
+        "0": 157,
+        "1": 151,
+        "2": 154,
+        "3": 145,
+        "4": 160,
+        "5": 160,
+        "6": 164,
+        "7": 173,
+        "8": 165,
+        "9": 147,
+        "10": 134,
+        "11": 109,
+        "12": 69,
+        "13": 56,
+        "14": 42,
+        "15": 51,
+        "16": 67,
+        "17": 87,
+        "18": 124,
+        "19": 130,
+        "20": 147,
+        "21": 159,
+        "22": 156,
+        "23": 152
+      },
       "end_time": "2026-12-31T08:00:00+0000"
     },
     {
